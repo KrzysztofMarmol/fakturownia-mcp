@@ -14,10 +14,10 @@ jobs:
       matrix:
         python: ["3.10", "3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: fakturownia-mcp
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: KrzysztofMarmol/fakturownia-client
           path: fakturownia-client
@@ -39,7 +39,7 @@ jobs:
   test-published:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v5
       - run: uv sync --no-sources --extra dev
       - run: uv run --no-sources pytest

@@ -9,10 +9,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # sibling checkout: [tool.uv.sources] points at ../fakturownia-client
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: fakturownia-mcp
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: KrzysztofMarmol/fakturownia-client
           path: fakturownia-client
@@ -32,7 +32,7 @@ jobs:
     needs: test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v5
       - name: Check alias version matches
         run: |
